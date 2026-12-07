@@ -1,0 +1,1 @@
+"""OsuCollector Beatmap Downloader package."""
